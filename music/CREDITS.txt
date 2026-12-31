@@ -1,0 +1,12 @@
+Regents of Tarnholt: music and sound
+
+All twelve pieces, the stings and the sound effects were written and produced for this game.
+
+Instruments heard in them were recorded by:
+- Versilian Community Sample Library (VCSL), Versilian Studios LLC and contributors, CC0 1.0
+- VSCO 2: Community Edition, Versilian Studios LLC (Sam Gossner) and Ivy Audio (Simon Dalzell)
+- MuseScore General sound set, S. Christian Collins, MIT License
+- FluidR3 sound set, Frank Wen and Michael Cowgill, MIT License
+
+Pieces: The Empty Throne, The Long Table, Candle and Ledger, The Crowd at the Gate, Seals on the Table,
+Quick Hands, What Comes of It, The Count, Twenty Years, The Archive, The Cider Corner, Lute.
